@@ -1,4 +1,4 @@
-Sample WebHelp Responsive Customization plugin that shows how you can use the [WebHelp Responsive XSLT-Import extension points](https://www.oxygenxml.com/doc/ug-editor/topics/whr-override-xslt-dita-xslt-import.html) to customize the generated HTML pages.
+This sample publishing template demonstrates how to change the output footer by using XSLT extension points.
 
 In this sample, the footer of the WebHelp Responsive output is modified by adding copyright information extracted from the DITA bookmap or by adding the output generation time.
 
